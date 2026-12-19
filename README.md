@@ -44,7 +44,7 @@ Este projeto realiza uma análise de dados completa para identificar os principa
 
 - **Taxa de churn inicial:** 56,7%
 - **Fatores críticos identificados:** contratos mensais, altos atrasos nos pagamentos e múltiplas ligações ao call center
-- **Simulação pós-análise:** aplicando filtros com base nos insights, a taxa de churn foi reavaliada para **15,78%**, demonstrando o impacto de estratégias direcionadas
+- **Simulação pós-análise:** aplicando filtros com base nos insights, a taxa de churn foi reavaliada para **15,78%**, descrevendo uma subpopulação selecionada; a diferença não estima efeito causal
 
 ---
 
@@ -85,7 +85,8 @@ Este projeto realiza uma análise de dados completa para identificar os principa
    ```bash
    cd Churn-Analysis-with-Python
    ```
-3. Execute o notebook:
+3. Instale as dependências com `pip install -r requirements.txt`.
+4. Execute o notebook:
    ```bash
    jupyter notebook "ipynb/Customer_Churn_Analysis.ipynb"
    ```
@@ -116,3 +117,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 ## ⚠️ Aviso Legal
 
 Este projeto possui fins exclusivamente educacionais e demonstrativos. Os dados utilizados são fictícios e as análises não devem ser aplicadas diretamente em cenários reais sem a devida validação e adaptação ao contexto de negócio.
+
+## Relatório reproduzível
+
+Execute `python analyze_churn.py` na raiz. O relatório apresenta a taxa global e por segmento, incluindo o denominador de cada grupo, sem excluir clientes por comportamento. Grupos pequenos devem ser interpretados com cautela; associações não demonstram causalidade.
